@@ -12,7 +12,7 @@
 - [ ] Domluvit s druhou skupinou strukturu repozitáře a výchozí větev `main`.
 
 ## Fáze 2: Jádro WebSocket serveru a business logika *(3.–4. 12. 2026)*
-- [ ] Inicializovat projekt v `websocket/src/` a nastavit základní WebSocket server.
+- [ ] Inicializovat projekt v `src/` a nastavit základní WebSocket server.
 - [ ] Implementovat autentizaci při připojení a správu místností/kanálů (`table:<id>`, `station:bar`, `station:kitchen`, `staff:waiters`).
 - [ ] Implementovat validaci příchozích zpráv a jednotný formát chyb (`type: "error"`).
 - [ ] Implementovat **stavový automat objednávky** (`CREATED` → `ACCEPTED` → `PREPARING` → `READY` → `SERVED` → `PAID` / `CANCELLED`).

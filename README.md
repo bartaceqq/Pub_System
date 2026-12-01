@@ -20,7 +20,7 @@ Aplikace zajišťuje komunikaci v reálném čase v hospodě **Tři Schody** —
 ## Struktura repozitáře
 
 ```text
-websocket/
+.
 ├── docs/
 │   ├── roadmap.md            # Plán vývoje a milníky do odevzdání
 │   ├── architecture.md       # Přehled architektury, rolí a netriviálních mechanik
