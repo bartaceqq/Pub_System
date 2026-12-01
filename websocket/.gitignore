@@ -1,0 +1,22 @@
+# Základní .gitignore (rozšíří se podle zvoleného jazyka/frameworku)
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+dist/
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# .NET / Java
+bin/
+obj/
+target/
+.idea/
+.vscode/
