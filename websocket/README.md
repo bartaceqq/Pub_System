@@ -12,6 +12,7 @@ Aplikace zajišťuje komunikaci v reálném čase v hospodě **Tři Schody** —
 
 ## Dokumentace
 
+- [Roadmapa projektu](docs/roadmap.md)
 - [Architektura a business logika](docs/architecture.md)
 - [Dokumentace WebSocket rozhraní](docs/websocket-api.md)
 - [Kontrakt s partnerskou aplikací](docs/partner-contract.md)
@@ -21,6 +22,7 @@ Aplikace zajišťuje komunikaci v reálném čase v hospodě **Tři Schody** —
 ```text
 websocket/
 ├── docs/
+│   ├── roadmap.md            # Plán vývoje a milníky do odevzdání
 │   ├── architecture.md       # Přehled architektury, rolí a netriviálních mechanik
 │   ├── websocket-api.md      # Katalog WebSocket zpráv, místností, chyb a heartbeat
 │   └── partner-contract.md   # Společný kontrakt s partnerskou dvojicí
